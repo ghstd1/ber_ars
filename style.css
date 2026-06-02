@@ -1,0 +1,369 @@
+
+body {
+    margin: 0;
+}
+
+header img.logo {
+    width: 30px;
+    height: auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    background-color: rgb(123, 203, 212);
+
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+header .logo-cont,
+header .actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header .account-icon {
+    height: 40px;
+    width: 40px;
+    background-color: antiquewhite;
+    border-radius: 50%;
+}
+
+
+
+
+.play-regular {
+  font-family: "Play", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.play-bold {
+  font-family: "Play", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.alumni-sans-collegiate-one-regular {
+  font-family: "Alumni Sans Collegiate One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.alumni-sans-collegiate-one-regular-italic {
+  font-family: "Alumni Sans Collegiate One", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.cormorant-infant {
+  font-family: "Cormorant Infant", serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.stalinist-one-regular {
+  font-family: "Stalinist One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+main {
+    padding: 0 150px;
+    background-color: rgb(255, 255, 255);
+}
+
+
+
+
+
+
+
+
+
+
+main h2 {
+    font-size: 40px;
+    font-family: "Stalinist One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+main p, h3 {
+    font-family: "Cormorant Infant", serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
+
+main .welcome h2 {
+    font-size: 35px;
+}
+main .fresh-news {
+    font-size: 35px;
+}
+
+main .welcome p {
+    padding: 0 20px;
+    font-size: 30px;
+}
+
+
+
+
+
+main .click-bait {
+    padding: 0 20px;
+    margin-bottom: 50px;
+}
+main .click-bait h3 {
+    font-size: 35px;
+}
+
+main .click-bait p {
+    font-size: 30px;
+}
+
+
+
+
+
+
+
+main .sub-news {
+    display: flex;
+    gap: 10px;
+    /* position: fixed;
+    top: 100px; */
+    
+}
+
+main .sub-news h3 {
+    font-size: 29px;
+}
+
+main .sub-news .novosti {
+    border-right: 2px solid black;
+
+    padding: 0 20px;
+}
+
+main .sub-news .novosti:last-child {
+    border-right: none;
+}
+
+main .novosti p {
+    font-size: 24px;
+}
+
+
+
+
+
+
+main .release-wrap {
+    display: flex;
+    gap: 70px;
+}
+
+main .music img {
+    width: 200px;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 10%;
+}
+
+main .music span {
+    padding: 0 10px;
+}
+main .music {
+    display: flex;
+    flex-direction: column;
+
+}
+
+main .music span {
+    font-family: "Play", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+
+
+
+
+
+.cookies-wrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.cookies {
+    background-color: darkturquoise;
+    padding: 10px 10px;
+
+}
+
+.zakrit {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.zakrit .cookies-accept {
+    flex-grow: 1;
+    font-size: 30px;
+    background-color:rgb(255, 255, 255);
+
+}
+
+/* .zakrit .cookies-close {
+    background-color:rgb(255, 255, 255);
+    transition: all 2s ease-in-out;
+}
+
+.zakrit .cookies-close:hover {
+    background-color:rgb(120, 49, 11);
+    transform: scale(.1) rotate(360deg);
+}
+
+.zakrit .cookies-accept:hover {
+    background-color:rgb(255, 249, 137);
+    transform: scale(3) rotate(360deg);
+} */
+
+.zakrit .cookies-accept {
+    transition: all 2s ease-in-out;
+}
+
+.cookies-accept h3 {
+    margin: 100px;
+}
+
+
+
+
+
+
+/*���� ����������*/
+
+.release-page-wrap {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.golova {
+    display:flex;
+    justify-content: space-between;
+}
+.release-page {
+    height:auto;
+    width:80%;
+    background-color: rgb(123, 203, 212);
+    border-style: solid;
+    border-color: black;
+    border-radius: 1%;
+}
+
+.golova {
+    margin: 0 20px;
+    align-items: center;
+}
+
+.release-page-all {
+    display:flex;
+    padding: 0 20px;
+    gap: 50px;
+}
+
+.release-page-all img {
+    height:500px;
+    width:auto;
+}
+
+.release-page-text {
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+}
+
+.release-page-imya {
+    font-family: "Cormorant Infant", serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.release-page-text p {
+    margin-right:20%;
+}
+
+.release-page-description {
+    font-family: "Cormorant Infant", serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+}
+
+
+.release-page-info {
+    display:flex;
+    flex-direction: column;
+    align-content:flex-start;
+    gap:3px;
+    font-size:15px;
+    font-family: "Play", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.release-page-tracklist {
+    display:flex;
+    padding: 40px 20px;
+    flex-direction: column;
+    gap:10px;
+    font-family: "Play", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.disabled {
+    display: none;
+}
